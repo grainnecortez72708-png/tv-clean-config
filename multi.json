@@ -1,12 +1,1 @@
-{
-  "urls": [
-    {
-      "name": "⚡王二小｜纯净秒播",
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/grainnecortez72708-png/tv-clean-config/main/wex.json"
-    },
-    {
-      "name": "⚡南风｜纯净秒播",
-      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/grainnecortez72708-png/tv-clean-config/main/nanfeng.json"
-    }
-  ]
-}
+{"urls": [{"name": "⚡王二小｜极速秒播(主力1)", "url": "https://gh-proxy.org/https://raw.githubusercontent.com/grainnecortez72708-png/tv-clean-config/main/wex.json"}, {"name": "⚡南风｜直连秒播(主力2)", "url": "https://gh-proxy.org/https://raw.githubusercontent.com/grainnecortez72708-png/tv-clean-config/main/nanfeng.json"}, {"name": "🐼肥猫｜阿里腾讯节点秒播", "url": "https://gh-proxy.org/https://raw.githubusercontent.com/grainnecortez72708-png/tv-clean-config/main/ysc_feimao.json"}, {"name": "🍚饭太硬｜港韩剧不卡秒播", "url": "https://gh-proxy.org/https://raw.githubusercontent.com/grainnecortez72708-png/tv-clean-config/main/ysc_fty.json"}, {"name": "💎牛虎｜免扫2K超清专线", "url": "https://gh-proxy.org/https://raw.githubusercontent.com/grainnecortez72708-png/tv-clean-config/main/ysc_niuhu.json"}, {"name": "🐯老刘备｜外剧多线秒播", "url": "https://gh-proxy.org/https://raw.githubusercontent.com/grainnecortez72708-png/tv-clean-config/main/ysc_liubei.json"}, {"name": "🌸动漫专线｜纯番剧大全", "url": "https://gh-proxy.org/https://raw.githubusercontent.com/grainnecortez72708-png/tv-clean-config/main/ysc_anime.json"}, {"name": "⚡36万片库｜免插件永久直连", "url": "https://gh-proxy.org/https://raw.githubusercontent.com/grainnecortez72708-png/tv-clean-config/main/ysc_cms.json"}]}
